@@ -3,7 +3,7 @@
 
 package:
   name: r-targets
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 28fa4443d6ade49423ee00efe622b1707690b84ad40aae551bcbc5b77896a69e
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
